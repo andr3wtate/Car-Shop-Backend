@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated
+.springBeans
+.sts4-cache
+
+# Java / Gradle
+.gradle/
+.gradle-home/
+.gradle-local/
+.gradle-user-home/
+build/
+**/build/
+**/bin/
+out/
+**/out/
+
+# C++ / CMake
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+compile_commands.json
+delivery-service-cpp/build/
+delivery-service-cpp/build-*/
+
+# Local temporary artifacts
+.tmp-order-jar/
+.tmp-storage-jar/
+*.log
+logs/
+DELIVERY_SERVICE_CPP_*.md
